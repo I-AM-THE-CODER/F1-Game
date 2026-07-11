@@ -1,0 +1,6 @@
+{
+  "name": "Apex Formula",
+  "description": "An immersive F1-inspired racing game built in Jetpack Compose featuring 60FPS canvas, advanced vehicle physics (downforce/drag/tire wear), AI opponents, DRS, pit stops, and customizable team contracts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
